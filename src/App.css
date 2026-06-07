@@ -1,0 +1,81 @@
+.app {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: #f3f0ff;
+padding: 20px;
+}
+
+.form-card {
+width: 100%;
+max-width: 420px;
+padding: 32px;
+border-radius: 18px;
+background: #ffffff;
+box-shadow: 0 12px 30px rgba(70, 41, 120, 0.15);
+text-align: left;
+}
+
+.form-card h1 {
+margin: 0 0 10px;
+color: #3b0764;
+text-align: center;
+}
+
+.form-card p {
+margin-bottom: 24px;
+color: #6b7280;
+text-align: center;
+}
+
+.form {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.form label {
+font-weight: 600;
+color: #3b0764;
+}
+
+.form input {
+padding: 12px;
+border: 1px solid #c4b5fd;
+border-radius: 10px;
+font-size: 16px;
+}
+
+.form input:focus {
+outline: none;
+border-color: #7c3aed;
+box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+.form button {
+margin-top: 12px;
+padding: 12px;
+border: none;
+border-radius: 10px;
+background: #7c3aed;
+color: white;
+font-size: 16px;
+font-weight: 600;
+cursor: pointer;
+}
+
+.form button:hover {
+background: #5b21b6;
+}
+
+.form button:disabled {
+background: #a78bfa;
+cursor: not-allowed;
+}
+
+.error {
+color: #dc2626;
+font-size: 14px;
+margin-bottom: 6px;
+}
